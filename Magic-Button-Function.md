@@ -1,6 +1,6 @@
 There is only one `Magic Button` function that allows you to change the effect of a button press and only under a specific circumstance. A single button press function is available when the Jewelbot is unplugged and doesn't have any friends to show.  This function will allow you to code up a really cool effect and show it off to your friends, while keeping all the friendship functionality.
 
-You can use any of these functions independently or all together. 
+You can use any of these functions below independently or all together within the button press function. 
 
 See Also:
 * [Leds](https://github.com/Jewelbots/arduino-friendship/wiki/Leds)
