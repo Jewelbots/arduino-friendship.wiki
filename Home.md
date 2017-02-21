@@ -21,4 +21,4 @@ We are iterating on the Jewelbots API and adding more functionality constantly. 
 * [LED Animations](https://github.com/Jewelbots/arduino-friendship/wiki/LED-Animations)
 * [Buzzer](https://github.com/Jewelbots/arduino-friendship/wiki/Buzzer)
 * [Magic Button](https://github.com/Jewelbots/arduino-friendship/wiki/Magic-Button-Function)
-* [Friendship Groups] (tbd)
+* [Friendship Groups] (https://github.com/Jewelbots/arduino-friendship/wiki/Friendship-Groups)
