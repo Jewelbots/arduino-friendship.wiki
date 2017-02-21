@@ -3,9 +3,9 @@ There is only one `Magic Button` function that allows you to change the effect o
 You can use any of these functions independently or all together. 
 
 See Also:
-* [Leds](https://github.com/Jewelbots/arduino-library/wiki/Leds)
-* [Led Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
-* [Buzzer](https://github.com/Jewelbots/arduino-library/wiki/Buzzer)
+* [Leds](https://github.com/Jewelbots/arduino-friendship/wiki/Leds)
+* [Led Animations](https://github.com/Jewelbots/arduino-friendship/wiki/LED-Animations)
+* [Buzzer](https://github.com/Jewelbots/arduino-friendship/wiki/Buzzer)
 
 
 ## **COMPONENT INITIALIZATION**
@@ -24,12 +24,12 @@ See Also:
 
 ## **API**
 * button_press(void)
-  ```js
+```js
   LED led;
-    void button_press(void){
-      led.turn_on_single(NW, GREEN);
-   }
-  ```
+  void button_press(void){
+    led.turn_on_single(NW, GREEN);
+  }
+```
 
 
 
