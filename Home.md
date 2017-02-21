@@ -17,8 +17,8 @@ OR
 
 We are iterating on the Jewelbots API and adding more functionality constantly. Stay tuned for updates.  
 
-* [LEDs](https://github.com/Jewelbots/arduino-library/wiki/Leds)
-* [LED Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
-* [Buzzer](https://github.com/Jewelbots/arduino-library/wiki/Buzzer)
-* [Magic Button](https://github.com/Jewelbots/arduino-library/wiki/Magic-Button-Functions)
+* [LEDs](https://github.com/Jewelbots/arduino-friendship/wiki/Leds)
+* [LED Animations](https://github.com/Jewelbots/arduino-friendship/wiki/LED-Animations)
+* [Buzzer](https://github.com/Jewelbots/arduino-friendship/wiki/Buzzer)
+* [Magic Button](https://github.com/Jewelbots/arduino-friendship/wiki/Magic-Button-Function)
 * [Friendship Groups] (tbd)
