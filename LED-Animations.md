@@ -1,7 +1,7 @@
 The `Animation`class constructs objects that represent all the LEDs attached to the physical Jewelbot. There are 4 LEDs total that are connected to the Jewelbot.
 
 See Also:
-* [Leds](https://github.com/Jewelbots/arduino-library/wiki/Leds)
+* [LEDs](https://github.com/Jewelbots/arduino-friendship/wiki/Leds)
 
 ## **COMPONENT INTIALIZATION**
 
