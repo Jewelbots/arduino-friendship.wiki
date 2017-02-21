@@ -6,7 +6,7 @@ Contributors welcomed! If you'd like to chat with us, you can join us on Slack [
 
 ## Getting Started
 
-There are few ways to code locally for the Jewelbots library. 
+There are few ways to code locally for the Jewelbots library. (These methods may need a bit of modification to work with the newer Jewelbots Friendship Library.)
 * [This node package](https://www.npmjs.com/package/jewelbots-autodev#1-create-a-json-config-file-in-your-project-directorys-root-and-save-it-as-jbauto) by @noopkat 
 
 OR
