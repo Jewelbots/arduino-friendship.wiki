@@ -3,8 +3,8 @@ There is only one `Magic Button` function that allows you to change the effect o
 You can use any of these functions below independently or all together within the button press function. 
 
 See Also:
-* [Leds](https://github.com/Jewelbots/arduino-friendship/wiki/Leds)
-* [Led Animations](https://github.com/Jewelbots/arduino-friendship/wiki/LED-Animations)
+* [LEDs](https://github.com/Jewelbots/arduino-friendship/wiki/Leds)
+* [LED Animations](https://github.com/Jewelbots/arduino-friendship/wiki/LED-Animations)
 * [Buzzer](https://github.com/Jewelbots/arduino-friendship/wiki/Buzzer)
 
 
