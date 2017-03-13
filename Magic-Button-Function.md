@@ -14,10 +14,17 @@ See Also:
 // To use the Magic Button in Arduino,
 // use the following functions to define what happens
 
-  void button_press(void){
-    // Define what happens when the Magic Button is pressed quickly
-    // (when the Jewelbot is not plugged into power)
-  }
+void button_press(void){
+   // Define what happens when the Magic Button is pressed quickly
+   // (when the Jewelbot is not plugged into power)
+}
+
+// You also have to tell Arduino that you would like to use the button
+// Run this command in the setup function:
+
+void setup() {
+    set_arduino_button();
+}
 
 ```
 
