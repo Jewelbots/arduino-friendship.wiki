@@ -6,6 +6,8 @@ The messages output from the Jewelbot can be viewed on the Serial Monitor.
 The Serial Monitor is located in the Tools menu of the Arduino IDE.
 Before accessing the Serial Monitor, the Jewelbot must be plugged in and the proper USB port selected under the Tools -> Port: menu.
 
+Once the Jewelbots Friendship Board is selected, there is an example sketch of this functionality under the File -> Examples -> Jewelbots_Examples called USB_output.ino.
+
 Before getting to outputting messages, a function which sets up the Jewelbot to enable the messaging.
 
 ## **Setup for USB output**
